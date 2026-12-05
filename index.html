@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<header class="top"><div class="wrap"><b>Gamal Mohamed </b>
+<nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="cta" href="#contact">Contact</a><button id="theme" aria-label="Toggle dark mode">◐</button></nav></div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <span class="status"><i></i>Available for new projects</span>
+    <h1>I turn complex problems into <span>software that ships.</span></h1>
+    <p class="lead">I’m Gamal Mohamed , a front-end developer based in Giza. I take products from database to interface, with clean code, fast pages and clear communication.</p>
+    <div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+  <div class="side">
+  <figure class="photo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-4.4 4-7 9-7s9 2.6 9 7z"/></svg><img src="me.jpg.jpeg" alt="Portrait of Your Name" width="400" height="500"></figure>
+  <div class="code" aria-label="Developer summary as code">
+    <div class="d"><i></i><i></i><i></i></div>
+<span class="k">const</span> developer = {<br>
+&nbsp;&nbsp;name: <span class="s">"Gamal Mohamed "</span>,<br>
+&nbsp;&nbsp;role: <span class="s">"front-end Developer"</span>,<br>
+&nbsp;&nbsp;location: <span class="s">"Giza, Egypt"</span>,<br>
+&nbsp;&nbsp;stack: [<span class="s">"TypeScript"</span>, <span class="s">"React"</span>, <span class="s">"Node"</span> <span class="s"></span>]<br>
+&nbsp;&nbsp;experience: <span class="s">"3+ years"</span>,<br>
+&nbsp;&nbsp;languages: [<span class="s">"Arabic"</span>, <span class="s">"English"</span>],<br>
+&nbsp;&nbsp;<span class="c">// open to remote &amp; relocation</span><br>
+};
+  </div></div>
+</section>
+
+<section class="sec" id="work">
+  <h2>Selected work</h2>
+  <p class="sub">Real products with real results. Filter by what you care about, and open any card for the full case study.</p>
+  <div class="chips" role="group" aria-label="Filter projects">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="frontend" aria-pressed="false">Frontend</button>
+    <button class="chip" data-f="backend" aria-pressed="false">Backend</button>
+  </div>
+  <div class="grid">
+    <article class="card feat" data-cat="frontend" data-open="false" style="--a:#5B3DF5;--b:#2B1C9E">
+      <div class="shot"><div class="win"><div class="d"><i></i><i></i><i></i></div><u></u><u></u><u></u><u></u></div></div>
+      <div class="body"><span class="badge">Fully responsive: mobile &amp; desktop</span>
+        <h3>E-commerce Product Page</h3><p>A product page with an image gallery, quantity selector and a working shopping cart.</p>
+        <ul class="tags"><li>HTML</li><li>Tailwind CSS</li><li>Vanilla JavaScript</li></ul>
+        <div class="case"><dl><dt>Goal</dt><dd>Build a complete shopping flow without a framework: browse images, choose a quantity, add to cart.</dd><dt>My role</dt><dd>Designed and coded the whole page: a thumbnail gallery on desktop, a swipe-style slider and burger menu on mobile, and a cart with live totals, item badge and delete.</dd><dt>Outcome</dt><dd>One codebase that adapts from phone to desktop, with discount pricing calculated from the product data.</dd></dl></div>
+        <div class="row"><button aria-expanded="false">Read case study</button><a href="#">Live demo</a><a href="#">Source code</a></div></div>
+    </article>
+    <article class="card feat" data-cat="frontend backend" data-open="false" style="--a:#0E8F6E;--b:#0A4D55">
+      <div class="shot"><div class="win"><div class="d"><i></i><i></i><i></i></div><u></u><u></u><u></u><u></u></div></div>
+      <div class="body"><span class="badge">Includes a playable simulator</span>
+        <h3>SmartPark: Smart Parking System</h3><p>A parking system with slot sensors, an automatic gate and safety alerts, shown through a website and a driving game.</p>
+        <ul class="tags"><li>HTML &amp; CSS</li><li>JavaScript</li><li>Canvas</li><li>Supabase</li><li>IoT sensors</li></ul>
+        <div class="case"><dl><dt>Goal</dt><dd>Let people try a smart parking system in minutes, without needing the hardware in front of them.</dd><dt>My role</dt><dd>Built the Arabic (RTL) website with a live demo: reserve a slot, arrive, leave, and trigger a gas and heat alert. Built a canvas driving game with car physics, per-slot IR sensors, an ultrasonic gate that opens as you approach, and a buzzer and exhaust fan that react to alerts. Added a contact form verified by email code with Supabase.</dd><dt>Outcome</dt><dd>A visitor can drive in, park and see every sensor react, which explains the project better than a description.</dd></dl></div>
+        <div class="row"><button aria-expanded="false">Read case study</button><a href="#">Play the simulator</a><a href="#">Source code</a></div></div>
+    </article>
+    
+  </div>
+</section>
+
+<section class="sec">
+  <h2>How I work</h2>
+  <p class="sub">What you can expect when we build something together.</p>
+  <div class="three">
+    <div><h3>I clarify first</h3><p>I turn vague requests into a clear scope, so we build the right thing the first time.</p></div>
+    <div><h3>I ship in small steps</h3><p>You see working software every week, not a surprise at the end.</p></div>
+    <div><h3>I leave it maintainable</h3><p>Tests, docs and readable code, so the next developer can pick it up fast.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <h2>Skills</h2>
+  <div class="skillrow"><b>Languages</b><ul class="tags"><li>JavaScript</li><li>Python</li></ul></div>
+  <div class="skillrow"><b>Frontend</b><ul class="tags"><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Accessibility</li></ul></div>
+  <div class="skillrow"><b>Backend</b><ul class="tags"><li>Node.js</li></ul></div>
+</section>
+
+<section class="sec" id="experience">
+  <h2>Experience</h2><p class="sub"></p>
+  <ol class="tl">
+    <li><h3>Front-end Developer, freelancer </h3><small>2024 – Present</small><p></p></li>
+    <li><h3>Junior Developer</h3><small>2022 – 2024</small><p></p></li>
+  </ol>
+</section>
+
+<section class="sec">
+  <blockquote>"Working with him was a great experience. He is creative, dedicated, and always eager to learn and deliver high-quality results."
+
+    <footer>A real sentence from a client about what it was like to work with me.</footer></blockquote>
+</section>
+
+<section class="sec" id="contact">
+  <h2>Let’s build something.</h2>
+  <p class="sub">Tell me what you’re working on. I reply within one day.</p>
+  <a class="mail" id="mail" href="mailto:gm8066242@gmail.com">gm8066242@gmail.com</a>
+  <div class="links"><button class="btn" id="copy">Copy email</button><a href="https://www.facebook.com/share/1HePkjpftx/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/jimmy_pory?gwpx=MTlja3Njb25rMjNzZw==" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/qr/NS6C45MAQ65OO1" target="_blank" rel="noopener">WhatsApp</a></div>
+</section>
+<foot>© 2026 Gamal Mohamed</foot>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
